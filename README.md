@@ -4,9 +4,9 @@ HS PRO 제품의 공식 배포 저장소입니다. 프로그램 파일은 [Relea
 
 ## HS STONE PRO
 
-- 최신 버전: **v1.1.0** (라이선스 인증 적용)
-- 다운로드: https://github.com/HS-PRO-DEV/HS-PRO-RELEASES/releases/download/hs-stone-pro-v1.1.0/HsStonePro-1.1.0-win-x64.zip
-- 배포 페이지: https://github.com/HS-PRO-DEV/HS-PRO-RELEASES/releases/tag/hs-stone-pro-v1.1.0
+- 최신 버전: **v1.1.1**
+- 다운로드: https://github.com/HS-PRO-DEV/HS-PRO-RELEASES/releases/download/hs-stone-pro-v1.1.1/HsStonePro-1.1.1-win-x64.zip
+- 배포 페이지: https://github.com/HS-PRO-DEV/HS-PRO-RELEASES/releases/tag/hs-stone-pro-v1.1.1
 
 ### 설치·실행
 1. 위 다운로드 주소에서 ZIP 파일을 받아요.
